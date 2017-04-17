@@ -5,7 +5,7 @@
 
 
 ## Layer Pop-up
-* [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup.html)
+* html미리보기 :  [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup.html)
 * `vender.js` 와 `common.ui.js` 를 html상단에 외부로드 해주세요
 
  ``````
