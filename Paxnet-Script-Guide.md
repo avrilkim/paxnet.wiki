@@ -1,8 +1,8 @@
 ## Category
-1. [layer Pop-up](#layer-pop-up)
+1. [Layer Pop-up](#Layer-pop-up)
 2. window pop-up
 
-## layer Pop-up
+## Layer Pop-up
 * `vender.js` 와 `common.ui.js` 를 html상단에 외부로드 해주세요
 
  ``````
