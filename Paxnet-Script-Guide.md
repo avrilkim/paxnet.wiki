@@ -5,6 +5,7 @@
  <link rel="stylesheet" href="../../common/css/script.add.css"/>
  <script src="../../common/js/vender.js"></script>
  <script src="../../common/js/common.ui.js"></script>
+ <script src="../../common/js/ui.js"></script>
  ``````
 
 ## Category
