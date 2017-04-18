@@ -77,7 +77,7 @@
 >  1. cont-area에 `.toggle_wrap 클라스를 추가해주세요`
 >  2. 열려지는 영역에 `.toggle_area 클라스를 추가해주세요`
 
-* 토글기능 disable/able 
+* 개발사용시 : 토글기능 disable/able 
  ``````
  $(‘.toggle').attr('disabled',true); //버튼 비활성화 
  $(‘.toggle').attr('disabled',false); //버튼 활성화 
