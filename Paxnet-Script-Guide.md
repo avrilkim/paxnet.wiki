@@ -16,7 +16,7 @@
 
 
 ## Layer Pop-up
-* html미리보기 :  [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup.html)
+* sample page :  [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup.html)
 * 팝업 레이아웃을 실행할 버튼과 열리게 될 팝업에 class를 지정해 줍니다.
  ``````
  <button type="button" href="#원하는아이디" class="open_modal">레이어 팝업보기</button>
