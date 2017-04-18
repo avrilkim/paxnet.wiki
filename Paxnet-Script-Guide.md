@@ -1,6 +1,6 @@
 
 ## Category
-1. [Layer Pop-up](#Layer-pop-up)
+1. [Layer Pop-up](#layer-pop-up)
 2. window pop-up
 
 
