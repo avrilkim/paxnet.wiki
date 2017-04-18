@@ -1,3 +1,11 @@
+## 스크립트 공통추가부분
+* `vender.js` 와 `common.ui.js` 를 html상단에 외부로드 해주세요
+
+ ``````
+ <link rel="stylesheet" href="../../common/css/script.add.css"/>
+ <script src="../js/vender.js"></script>
+ <script src="../js/common.ui.js"></script>
+ ``````
 
 ## Category
 1. [Layer Pop-up](#layer-pop-up)
@@ -8,13 +16,6 @@
 
 ## Layer Pop-up
 * html미리보기 :  [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup.html)
-* `vender.js` 와 `common.ui.js` 를 html상단에 외부로드 해주세요
-
- ``````
- <script src="../js/vender.js"></script>
- <script src="../js/common.ui.js"></script>
- ``````
-
 * 팝업 레이아웃을 실행할 버튼과 열리게 될 팝업에 class를 지정해 줍니다.
  ``````
  <button type="button" href="#원하는아이디" class="open_modal">레이어 팝업보기</button>
