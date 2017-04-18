@@ -1,8 +1,9 @@
 
 ## Category
 1. [Layer Pop-up](#layer-pop-up)
-2. [window pop-up](#window-pop-up)
-3. [document.cookie](#documentcookie)
+2. [Window pop-up](#window-pop-up)
+3. [Document.cookie](#documentcookie)
+4. [Toggle](#toggle)
 
 
 ## Layer Pop-up
@@ -59,3 +60,18 @@
  ``````
 > 1. 생성 - `쿠키명(strCkName), 쿠키값(strCkValue), 쿠키만료날짜(strCkOption)`
 > 2. 반환 - `쿠키명(strCkName)`
+
+
+## Toggle
+* 열고/닫힘의 default 설정이 가능하게 한다.( Toggle 열림설정 - .toggle_area.open )
+ ``````
+ <div class="cont-area toggle_wrap">   //클라스추가
+    <div>
+       <button type="button" class="toggle"><span class="">조건검색</span></button>
+    </div>
+    <div class="toggle_area">  //클라스추가
+    </div>
+ </div>
+ ``````
+>  1. cont-area에 `.toggle_wrap 클라스를 추가해주세요`
+>  2. 열려지는 영역에 `.toggle_wrap 클라스를 추가해주세요`
