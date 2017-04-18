@@ -1,7 +1,7 @@
 
 ## Category
 1. [Layer Pop-up](#layer-pop-up)
-2. window pop-up
+2. [window pop-up](#window-pop-up)
 
 
 ## Layer Pop-up
@@ -23,3 +23,24 @@
  ``````
 > 1. 버튼에는 `open_modal` 클라스와 레이어 팝업의 아이디를 링크걸어줍니다.
 > 2. 열리게 될 레이어 팝업에는 버튼에 걸어준 링크 아이디를 넣어준후, 닫히는 버튼에 `close-pop`을 넣습니다.
+
+
+
+## Window Pop-up
+* 새창으로 열리는 윈도우팝업을 실행할수 있습니다.
+* 3개의 변수가(String Type) 전달 가능하다. 
+
+ ``````
+ _public.winPopup(url, title, option)
+
+ url //열리는창 URL
+ title // popUp title
+ option // width=800 , height=700, toolbar=no, menubar=no, scrollbars=no, resizable=yes 
+   - width // window popUp의 너비
+   - height // window popUp의 높이
+   - toolbar // 툴바 사용여부
+   - menubar // 메뉴바 사용여부
+   - scrollbars //스크롤링 사용여부
+   - resizable //사이즈조정 가능여부  
+ ``````
+>   사용예시 : _public.winPopup('http://www.naver.com', 'naver', 'width="500", height="500"')
