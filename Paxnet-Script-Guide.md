@@ -34,7 +34,7 @@
  _public.winPopup(url, title, option)
  _public.winPopup('http://www.naver.com', 'naver', 'width="500", height="500"')
  ``````
-> 1. url //열리는창 URL
+>  1. url //열리는창 URL
 >  2. title // popUp title
 >  3. option // width=800 , height=700, toolbar=no, menubar=no, scrollbars=no, resizable=yes 
 >     - width // window popUp의 너비
@@ -44,4 +44,4 @@
 >     - scrollbars //스크롤링 사용여부
 >     - resizable //사이즈조정 가능여부  
 
-**닫히는 버튼엔 layerPopup과 동일하게 close-pop 클라스를 넣어준다**
+>  **닫히는 버튼엔 layerPopup과 동일하게 close-pop 클라스를 넣어준다**
