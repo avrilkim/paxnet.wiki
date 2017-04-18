@@ -64,6 +64,7 @@
 
 ## Toggle
 * 열고/닫힘의 default 설정이 가능하게 한다.( Toggle 열림설정 - .toggle_area.open )
+* 예제 사이트 - http://paxnet.devtree.co.kr/rpan/html/pne/pnecon100.html
  ``````
  <div class="cont-area toggle_wrap">   //클라스추가
     <div>
