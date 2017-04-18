@@ -30,6 +30,11 @@
 
 > **팝업은 퍼블세팅으로 처음에 닫혀있다는 전제 조건을 갖는다.**
 
+* 개발사용시 : 클릭이벤트 없이 팝업열고자 할 경우
+``````
+$('해당버튼').trigger('custom_open_layer', function(){})
+``````
+> 선택자를 해당버튼 영역에 넣어 click 혹은 custom_open_layer로 실행한다.
 
 ## Window Pop-up
 * html미리보기 : [http://paxnet.devtree.co.kr/rpan/html/guide/guide_script_01.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_script_01.html)
