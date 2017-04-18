@@ -32,7 +32,11 @@
 
 * 개발사용시 : 클릭이벤트 없이 팝업열고자 할 경우
 ``````
+// custom_open_layer : 팝업오픈
 $('해당버튼').trigger('custom_open_layer', function(){})
+
+// 예제페이지 테스트 가능
+$('.c01').trigger('custom_open_layer', function(){}) 
 ``````
 > 선택자를 해당버튼 영역에 넣어 click 혹은 custom_open_layer로 실행한다.
 
