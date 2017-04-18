@@ -2,6 +2,7 @@
 ## Category
 1. [Layer Pop-up](#layer-pop-up)
 2. [window pop-up](#window-pop-up)
+3. [document.cookie](#documentcookie)
 
 
 ## Layer Pop-up
@@ -46,3 +47,15 @@
 >     - resizable //사이즈조정 가능여부  
 
 >  **닫히는 버튼엔 onClick="window.open('','_self').close();" 넣어준다**
+
+
+## Document.cookie
+* setcookie 함수를 호출하여, 쿠키를 저장할 수 있습니다.
+ ``````
+ //쿠키를 생성하는 함수 설정
+ _public.setCookie(strCkName, strCkValue, strCkOption)
+ //생성한 쿠키 반환
+ _public.getCookie(strCkName)
+ ``````
+> 1. 생성 - `쿠키명(strCkName), 쿠키값(strCkValue), 쿠키만료날짜(strCkOption)`
+> 2. 반환 - `쿠키명(strCkName)`
