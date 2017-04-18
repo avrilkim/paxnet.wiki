@@ -74,4 +74,4 @@
  </div>
  ``````
 >  1. cont-area에 `.toggle_wrap 클라스를 추가해주세요`
->  2. 열려지는 영역에 `.toggle_wrap 클라스를 추가해주세요`
+>  2. 열려지는 영역에 `.toggle_area 클라스를 추가해주세요`
