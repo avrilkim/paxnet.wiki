@@ -47,7 +47,7 @@ $('.c01').trigger('custom_open_layer', function(){})
 
  ``````
  util.winPopup(url, title, option)
- util.winPopup('http://www.naver.com', 'naver', 'width="500", height="500"')
+ util.winPopup('http://www.naver.com', 'naver', 'width=500, height=500')
  ``````
 >  1. url //열리는창 URL
 >  2. title // popUp title
