@@ -5,7 +5,7 @@
  <link rel="stylesheet" href="../../common/css/script.add.css"/>
  <script src="../../common/js/vender.js"></script>
  <script src="../../common/js/common.ui.js"></script>
- <script src="../../common/js/ui.js"></script>
+ <script src="../../common/js/ui.js"></script> <!--추후에 삭제될 스크립트-->
  ``````
 
 ## Category
@@ -28,6 +28,7 @@
 > 1. 버튼에는 `open_modal` 클라스와 레이어 팝업의 아이디를 링크걸어줍니다.
 > 2. 열리게 될 레이어 팝업에는 버튼에 걸어준 링크 아이디를 넣어준후, 닫히는 버튼에 `close-pop`을 넣습니다.
 
+> **팝업은 퍼블세팅으로 처음에 닫혀있다는 전제 조건을 갖는다.**
 
 
 ## Window Pop-up
