@@ -27,6 +27,7 @@
 
 
 ## Window Pop-up
+* html미리보기 : [http://paxnet.devtree.co.kr/rpan/html/guide/guide_script_01.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_script_01.html)
 * 새창으로 열리는 윈도우팝업을 실행할수 있습니다.
 * 3개의 변수가(String Type) 전달 가능하다. 
 
@@ -44,4 +45,4 @@
 >     - scrollbars //스크롤링 사용여부
 >     - resizable //사이즈조정 가능여부  
 
->  **닫히는 버튼엔 layerPopup과 동일하게 close-pop 클라스를 넣어준다**
+>  **닫히는 버튼엔 onClick="window.open('','_self').close();" 넣어준다**
