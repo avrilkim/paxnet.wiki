@@ -32,15 +32,14 @@
 
  ``````
  _public.winPopup(url, title, option)
-
- url //열리는창 URL
- title // popUp title
- option // width=800 , height=700, toolbar=no, menubar=no, scrollbars=no, resizable=yes 
-   - width // window popUp의 너비
-   - height // window popUp의 높이
-   - toolbar // 툴바 사용여부
-   - menubar // 메뉴바 사용여부
-   - scrollbars //스크롤링 사용여부
-   - resizable //사이즈조정 가능여부  
+ _public.winPopup('http://www.naver.com', 'naver', 'width="500", height="500"')
  ``````
->   사용예시 : _public.winPopup('http://www.naver.com', 'naver', 'width="500", height="500"')
+>  1. url //열리는창 URL
+>  2. title // popUp title
+>  3. option // width=800 , height=700, toolbar=no, menubar=no, scrollbars=no, resizable=yes 
+>     - width // window popUp의 너비
+>     - height // window popUp의 높이
+>     - toolbar // 툴바 사용여부
+>     - menubar // 메뉴바 사용여부
+>     - scrollbars //스크롤링 사용여부
+>     - resizable //사이즈조정 가능여부  
