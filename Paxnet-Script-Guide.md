@@ -1,5 +1,5 @@
 ## 스크립트 공통추가부분
-* `vender.js` 와 `common.ui.js` 를 html상단에 외부로드 해주세요
+* `script.add.css / vender.js / common.ui.js / ui.js` 를 html상단에 외부로드 해주세요
 
  ``````
  <link rel="stylesheet" href="../../common/css/script.add.css"/>
