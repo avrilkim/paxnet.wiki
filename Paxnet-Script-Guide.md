@@ -76,6 +76,8 @@ $('.c01').trigger('custom_open_layer', function(){})
 <br/>
 
 ## Toggle
+* 4.1 Single Toggle
+
 1.[type1_싱글토글]
 ![toggle type1](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type1.png?raw=true)
 * 열고/닫힘의 default 설정이 가능하게 한다.( Toggle 열림설정 - .toggle_area.open )
