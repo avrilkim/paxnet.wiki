@@ -76,12 +76,12 @@ $('.c01').trigger('custom_open_layer', function(){})
 <br/>
 
 ## Toggle
-* 4.1 Single Toggle
+* [4.1](4.1) Single Toggle
+  >  열고/닫힘의 default 설정이 가능하게 한다.( Toggle 열림설정 - .toggle_area.open )
+  > 예제 사이트 - http://paxnet.devtree.co.kr/rpan/html/pne/pnecon100.html
 
-1.[type1_싱글토글]
 ![toggle type1](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type1.png?raw=true)
-* 열고/닫힘의 default 설정이 가능하게 한다.( Toggle 열림설정 - .toggle_area.open )
-* 예제 사이트 - http://paxnet.devtree.co.kr/rpan/html/pne/pnecon100.html
+
  ``````
  <div class="cont-area toggle_wrap">   //클라스추가
     <div>
