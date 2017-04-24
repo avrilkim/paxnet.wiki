@@ -76,11 +76,10 @@ $('.c01').trigger('custom_open_layer', function(){})
 <br/>
 
 ## Toggle
+>  예제 사이트 [http://paxnet.devtree.co.kr/rpan/html/guide/guide_script_02.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_script_02.html)
 *  [4.1](4.1) Single Toggle
 
     >  열고/닫힘의 default 설정이 가능하게 한다.( Toggle 열림설정 - .toggle_area.open )
-
-    >  예제 사이트 - http://paxnet.devtree.co.kr/rpan/html/pne/pnecon100.html
 
    ![toggle type1](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type1.png?raw=true)
 
@@ -110,8 +109,6 @@ $('.c01').trigger('custom_open_layer', function(){})
 
     >  열고/닫힘의 default 설정이 가능하게 한다.( Toggle 열림설정 - .toggle_area.open )
 
-    >  예제 사이트 - http://paxnet.devtree.co.kr/rpan/html/pne/pnecon100.html
-
   ![toggle type2](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type2.png?raw=true)
 
 
@@ -120,8 +117,6 @@ $('.c01').trigger('custom_open_layer', function(){})
 *  [4.3](4.3) Accordion Toggle
 
     >  열고/닫힘의 default 설정이 가능하게 한다.( Toggle 열림설정 - .toggle_area.open )
-
-    >  예제 사이트 - http://paxnet.devtree.co.kr/rpan/html/pne/pnecon100.html
 
   ![toggle type3](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type3.png?raw=true)
 
