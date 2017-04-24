@@ -76,26 +76,52 @@ $('.c01').trigger('custom_open_layer', function(){})
 <br/>
 
 ## Toggle
-*  <p>[4.1](4.1) Single Toggle </p>
+*  [4.1](4.1) Single Toggle
+
     >  열고/닫힘의 default 설정이 가능하게 한다.( Toggle 열림설정 - .toggle_area.open )
-    > 예제 사이트 - http://paxnet.devtree.co.kr/rpan/html/pne/pnecon100.html
 
-![toggle type1](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type1.png?raw=true)
+    >  예제 사이트 - http://paxnet.devtree.co.kr/rpan/html/pne/pnecon100.html
 
- ``````
- <div class="cont-area toggle_wrap">   //클라스추가
-    <div>
-       <button type="button" class="toggle"><span class="">조건검색</span></button>
+   ![toggle type1](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type1.png?raw=true)
+
+   >  1. cont-area에 `.toggle_wrap 클라스를 추가해주세요`
+   >  2. 열려지는 영역에 `.toggle_area 클라스를 추가해주세요`
+
+   ``````
+    <div class="cont-area toggle_wrap">   //클라스추가
+       <div>
+          <button type="button" class="toggle"><span class="">조건검색</span></button>
+       </div>
+       <div class="toggle_area">  //클라스추가
+       </div>
     </div>
-    <div class="toggle_area">  //클라스추가
-    </div>
- </div>
- ``````
->  1. cont-area에 `.toggle_wrap 클라스를 추가해주세요`
->  2. 열려지는 영역에 `.toggle_area 클라스를 추가해주세요`
+   ``````
 
-* 개발사용시 : 토글기능 disable/able 
- ``````
- $(‘.toggle').attr('disabled',true); //버튼 비활성화 
- $(‘.toggle').attr('disabled',false); //버튼 활성화 
- ``````
+   * 개발사용시 : 토글기능 disable/able 
+
+
+    ``````
+    $(‘.toggle').attr('disabled',true); //버튼 비활성화 
+    $(‘.toggle').attr('disabled',false); //버튼 활성화 
+    ``````
+<br/>
+
+*  [4.2](4.2) Step Toggle
+
+    >  열고/닫힘의 default 설정이 가능하게 한다.( Toggle 열림설정 - .toggle_area.open )
+
+    >  예제 사이트 - http://paxnet.devtree.co.kr/rpan/html/pne/pnecon100.html
+
+  ![toggle type2](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type2.png?raw=true)
+
+
+<br/>
+
+*  [4.3](4.3) Accordion Toggle
+
+    >  열고/닫힘의 default 설정이 가능하게 한다.( Toggle 열림설정 - .toggle_area.open )
+
+    >  예제 사이트 - http://paxnet.devtree.co.kr/rpan/html/pne/pnecon100.html
+
+  ![toggle type3](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type3.png?raw=true)
+
