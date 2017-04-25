@@ -83,8 +83,7 @@ $('.c01').trigger('custom_open_layer', function(){})
 
    ![toggle type1](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type1.png?raw=true)
 
-   >  1. cont-area에 `.toggle_wrap 클라스를 추가해주세요`
-   >  2. 열려지는 영역에 `.toggle_area 클라스를 추가해주세요`
+   >  cont-area에 `.toggle_wrap`추가 , 열려지는 영역에 `.toggle_area` 추가
 
    ``````
     <div class="cont-area toggle_wrap">   //클라스추가
@@ -96,18 +95,40 @@ $('.c01').trigger('custom_open_layer', function(){})
     </div>
    ``````
 
-   * 개발사용시 : 토글기능 disable/able 
+   > body하단에 스크립트 호출
 
 
     ``````
-    $(‘.toggle').attr('disabled',true); //버튼 비활성화 
-    $(‘.toggle').attr('disabled',false); //버튼 활성화 
+    var newSingleToggle = UI.Toggle.singToggle();  //singToggle 호출
     ``````
 <br/>
 
 *  [4.2](4.2) Step Toggle
 
-    >  열고/닫힘의 default 설정이 가능하게 한다.( Toggle 열림설정 - .toggle_area.open )
+    >  accordion_toggle 클라스추가 / toggle_area 제거
+
+    ``````
+       <ul class="step_toggle">
+           <li class="opener">
+                 <a>
+                 <div>
+                 </div>
+           </li>
+           <li>
+                 <a>
+                 <div>
+                 </div>
+           </li>
+       </ul>
+    ``````
+
+
+
+     >  body하단에서 스크립트 호출
+
+
+       var newStepToggle = UI.Toggle.stepToggle(); //stepToggle 호출
+
 
   ![toggle type2](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type2.png?raw=true)
 
@@ -116,7 +137,29 @@ $('.c01').trigger('custom_open_layer', function(){})
 
 *  [4.3](4.3) Accordion Toggle
 
-    >  열고/닫힘의 default 설정이 가능하게 한다.( Toggle 열림설정 - .toggle_area.open )
+    >  accordion_toggle 클라스추가 / toggle_area 제거
+
+    ``````
+       <ol class="accordion_toggle">
+           <li class="opener">
+                 <button>
+                 <ol>
+                 </ol>
+           </li>
+           <li>
+                 <button>
+                 <ol>
+                 </ol>
+           </li>
+       </ol>
+    ``````
+
+
+    >  body하단에서 스크립트 호출
+
+    ``````
+       var newAccordionToggle = UI.Toggle.accorToggle(); //accordionToggle 호출
+    ``````
 
   ![toggle type3](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type3.png?raw=true)
 
