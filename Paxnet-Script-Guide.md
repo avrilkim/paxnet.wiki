@@ -95,12 +95,6 @@ $('.c01').trigger('custom_open_layer', function(){})
     </div>
    ``````
 
-   > body하단에 스크립트 호출
-
-
-    ``````
-    var newSingleToggle = UI.Toggle.singToggle();  //singToggle 호출
-    ``````
 <br/>
 
 *  [4.2](4.2) Step Toggle
@@ -122,12 +116,6 @@ $('.c01').trigger('custom_open_layer', function(){})
        </ul>
     ``````
 
-
-
-     >  body하단에서 스크립트 호출
-
-
-       var newStepToggle = UI.Toggle.stepToggle(); //stepToggle 호출
 
 
   ![toggle type2](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type2.png?raw=true)
@@ -155,11 +143,6 @@ $('.c01').trigger('custom_open_layer', function(){})
     ``````
 
 
-    >  body하단에서 스크립트 호출
-
-    ``````
-       var newAccordionToggle = UI.Toggle.accorToggle(); //accordionToggle 호출
-    ``````
 
   ![toggle type3](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type3.png?raw=true)
 
