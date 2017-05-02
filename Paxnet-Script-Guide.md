@@ -86,7 +86,7 @@ $('.c01').trigger('custom_open_layer', function(){})
    >  cont-area에 `.toggle_wrap`추가 , 열려지는 영역에 `.toggle_area` 추가
 
    ``````
-    <div class="cont-area toggle_wrap">   //클라스추가
+    <div class="toggle_wrap">   //클라스추가
        <div>
           <button type="button" class="toggle"><span class="">조건검색</span></button>
        </div>
