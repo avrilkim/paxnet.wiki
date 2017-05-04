@@ -178,3 +178,56 @@ $('.c01').trigger('custom_open_layer', function(){})
    ``````
 
 <br/>
+
+
+## Calendar
+*  Single Calendar : 예제 사이트 [http://paxnet.devtree.co.kr/rpan/html/pne/pneall100.html](http://paxnet.devtree.co.kr/rpan/html/pne/pneall100.html)
+
+    >  기존데이터 날짜 검색용 calendar | 미래의 날은 검색이 불가하다. today를 클릭할경우, console을 통해 오늘 날짜 확인이 가능하다.
+
+
+   ``````
+    <span class="issue-date"> //달력 popup열리는 클라스
+       <button class="add-on"></button>
+    </span>
+    <button class="btn-s"></button> //오늘클릭
+
+   ``````
+
+   > bootstrap-datepicker 사용 : [참조] https://bootstrap-datepicker.readthedocs.io/en/latest/
+
+   > 하단 스크립트 추가 : 옵션 설정을 위해, 페이지 하단에 추가된 스크립트를 통해 속성을 변경할수 있다. 
+
+
+   ``````
+        $(".issue-date").datepicker({
+            format:'yyyy.mm.dd.DD',
+            endDate: '+0d',
+            autoclose: true
+	});
+        $(".issue-date").on('changeDate', function(ev){
+            $(this).datepicker('hide');
+            var getnDate = $(this).data('date');
+            var	ndate = getnDate.substring(0,10);
+            var nweek = getnDate.substring(11,12);
+	    var dateInsert = ndate + ' <span>' + nweek + '</span>';
+
+	    $('.date > strong').html(dateInsert);
+	});
+
+        $('.date .btn-s').on('click', function(){
+            var today = new Date();
+            var dd = today.getDate();
+            var mm = today.getMonth()+1; //January is 0!
+            var yyyy = today.getFullYear();
+            today = yyyy+ '.' + mm+ '.'+ dd;
+	    console.log('todayDate : ' + today);
+        })
+
+   ``````
+<br/>
+
+
+
+
+  ![calendar type1](https://github.com/avrilkim/avrilkim.github.io/blob/75ff411d7d5f12b4744daddfba6edcb8c6d1a6a2/images/calendar_type1.png?raw=true)
