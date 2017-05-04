@@ -181,6 +181,7 @@ $('.c01').trigger('custom_open_layer', function(){})
 
 
 ## Calendar
+*  bootstrap-datepicker 사용 : [참조] https://bootstrap-datepicker.readthedocs.io/en/latest/
 *  Single Calendar : 예제 사이트 [http://paxnet.devtree.co.kr/rpan/html/pne/pneall100.html](http://paxnet.devtree.co.kr/rpan/html/pne/pneall100.html)
 
     >  기존데이터 날짜 검색용 calendar | 미래의 날은 검색이 불가하다. today를 클릭할경우, console을 통해 오늘 날짜 확인이 가능하다.
@@ -194,7 +195,6 @@ $('.c01').trigger('custom_open_layer', function(){})
 
    ``````
 
-   > bootstrap-datepicker 사용 : [참조] https://bootstrap-datepicker.readthedocs.io/en/latest/
 
    > 하단 스크립트 추가 : 옵션 설정을 위해, 페이지 하단에 추가된 스크립트를 통해 속성을 변경할수 있다. 
 
@@ -231,3 +231,38 @@ $('.c01').trigger('custom_open_layer', function(){})
 
 
   ![calendar type1](https://github.com/avrilkim/avrilkim.github.io/blob/75ff411d7d5f12b4744daddfba6edcb8c6d1a6a2/images/calendar_type1.png?raw=true)
+
+
+
+*  Double Calendar : 예제 사이트 [http://paxnet.devtree.co.kr/rpan/html/pne/pnenew101.html](http://paxnet.devtree.co.kr/rpan/html/pne/pnenew101.html)
+
+    >  퍼블리싱 클라스 추가부분
+
+
+   ``````
+    <span class="startdate"> //달력 popup열리는 클라스
+       <button class="add-on"></button>
+    </span>
+    <span class="enddate"> //달력 popup열리는 클라스
+       <button class="add-on"></button>
+    </span>
+
+   ``````
+
+
+   > 하단 스크립트 추가 : 옵션 설정을 위해, 페이지 하단에 추가된 스크립트를 통해 속성을 변경할수 있다. 
+
+
+   ``````
+        $(".startdate,.enddate").datepicker();
+        $(".startdate,.enddate").on('changeDate', function(ev){
+            $(this).datepicker('hide');
+        });
+
+   ``````
+<br/>
+
+
+
+
+  ![calendar type1](https://raw.githubusercontent.com/avrilkim/avrilkim.github.io/0a11db9cc3ba961ce67b34ed4bfe9f7819a96923/images/calendar_type2.png)
