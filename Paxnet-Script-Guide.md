@@ -146,3 +146,35 @@ $('.c01').trigger('custom_open_layer', function(){})
 
   ![toggle type3](https://github.com/avrilkim/avrilkim.github.io/blob/master/images/toggle_type3.png?raw=true)
 
+
+
+## Tab
+>  예제 사이트 [http://paxnet.devtree.co.kr/rpan/html/guide/guide_script_03.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_script_03.html)
+*  [5.1](5.1) Simple Toggle
+
+    >  열고/닫힘의 default 설정이 가능하게 한다.( Tab 열림설정 - .selected )
+
+
+   ``````
+    <ul class="nav_tablist">   //클라스추가
+       <li class="nav_tab">첫번째탭</li> // 기본탭클라스
+       <li class="nav_tab selected">두번째탭</li> // 열림설정 
+       <li class="nav_tab">세번째탭</li>
+       <li class="nav_tab">네번째탭</li>
+    </ul>
+
+    <div class="tab_body_pane">
+    ///contents
+    </div>
+    <div class="tab_body_pane">
+    ///contents
+    </div>
+    <div class="tab_body_pane">
+    ///contents
+    </div>
+    <div class="tab_body_pane">
+    ///contents
+    </div>
+   ``````
+
+<br/>
