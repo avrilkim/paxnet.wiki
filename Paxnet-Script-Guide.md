@@ -149,7 +149,7 @@ $('.c01').trigger('custom_open_layer', function(){})
 
 
 ## Tab
->  예제 사이트 [http://paxnet.devtree.co.kr/rpan/html/guide/guide_script_03.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_script_03.html)
+>  예제 사이트 [http://paxnet.devtree.co.kr/rpan/html/pne/pnetre100.html](http://paxnet.devtree.co.kr/rpan/html/pne/pnetre100.html)
 *  [5.1](5.1) Simple Toggle
 
     >  열고/닫힘의 default 설정이 가능하게 한다.( Tab 열림설정 - .selected )
