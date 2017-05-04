@@ -13,6 +13,8 @@
 2. [Window pop-up](#window-pop-up)
 3. [Document.cookie](#documentcookie)
 4. [Toggle](#toggle)
+5. [Tab](#tab)
+6. [Calendar](#calendar)
 
 
 ## Layer Pop-up
