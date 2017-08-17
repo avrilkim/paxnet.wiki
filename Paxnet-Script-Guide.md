@@ -50,6 +50,10 @@ $('#원하는아이디').trigger('custom_open_layer');
 
 // 동적닫기
 $('#lay07 .cla-close').trigger('click');
+
+// 취소버튼이외에 닫기를 추가하고 싶을시
+버튼에 '.pop-close'클라스를 추가해 주세요.
+
 ``````
 > 선택자를 해당버튼 영역에 넣어 click 혹은 custom_open_layer로 실행한다.
 
