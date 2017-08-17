@@ -18,13 +18,24 @@
 
 
 ## Layer Pop-up
-* sample page :  [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup.html)
+Notice!! 해당 레이어 팝업은 종합편에서 모두 볼수 있으며, 작업시 간소하게 보시기 편하게 나눠진것입니다.
+
+* sample page 종합편 :  [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script.html)
+
+   1. 샘플 기본형 : [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script_sample1.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script_sample1.html)
+
+   2. 모바일 스크롤 : [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script_sample2.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script_sample2.html)
+
+   3. 버튼이 아닌 a 태그에 걸 경우 : [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script_sample3.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script_sample3.html)
+
+   4. 동적 레이어 생성인 경우 : [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script_sample4.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script_sample4.html)
+
 * 팝업 레이아웃을 실행할 버튼과 열리게 될 팝업에 class를 지정해 줍니다.
  ``````
  <button type="button" href="#원하는아이디" class="open_modal">레이어 팝업보기</button>
  
  <div class="pop-layer" id="원하는아이디">
-     <button class="close-pop">닫기</button>
+     <button class="cla-close">닫기</button>
  </div>
  ``````
 > 1. 버튼에는 `open_modal` 클라스와 레이어 팝업의 아이디를 링크걸어줍니다.
@@ -34,11 +45,11 @@
 
 * 개발사용시 : 클릭이벤트 없이 팝업열고자 할 경우
 ``````
-// custom_open_layer : 팝업오픈
-$('해당버튼').trigger('custom_open_layer', function(){})
+// custom_open_layer : 동적오픈
+$('#원하는아이디').trigger('custom_open_layer');
 
-// 예제페이지 테스트 가능
-$('.c01').trigger('custom_open_layer', function(){}) 
+// 동적닫기
+$('#lay07 .cla-close').trigger('click');
 ``````
 > 선택자를 해당버튼 영역에 넣어 click 혹은 custom_open_layer로 실행한다.
 
