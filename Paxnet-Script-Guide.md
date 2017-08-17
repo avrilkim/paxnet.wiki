@@ -30,11 +30,11 @@ _**Notice!! 해당 레이어 팝업은 종합편에서 모두 볼수 있으며, 
 
    4. 동적 레이어 생성인 경우 : [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script_sample4.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script_sample4.html)
 
-* 팝업 레이아웃을 실행할 버튼과 열리게 될 팝업에 class를 지정해 줍니다.
+* 팝업 레이아웃을 실행할 버튼과 열리게 될 팝업에 _**'# 원하는아이디'**_를 지정해 줍니다.
  ``````
- <button type="button" href="#원하는아이디" class="open_modal">레이어 팝업보기</button>
+ <button type="button" _**href="#원하는아이디"**_ _**class="open_modal"**_>레이어 팝업보기</button>
  
- <div class="pop-layer" id="원하는아이디">
+ <div class="pop-layer" _**id="원하는아이디"**_>
      <button class="cla-close">닫기</button>
  </div>
  ``````
