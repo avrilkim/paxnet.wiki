@@ -20,7 +20,7 @@
 ## Layer Pop-up
 _**Notice!! 해당 레이어 팝업은 종합편에서 모두 볼수 있으며, 작업시 간소하게 보시기 편하게 나눠진것입니다.**_
 
-* sample page 종합편 :  [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script.html)
+* sample page 종합편 (모바일 버전으로 확인바람) :  [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script.html)
 
    1. 샘플 기본형 : [http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script_sample1.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_popup_script_sample1.html)
 
