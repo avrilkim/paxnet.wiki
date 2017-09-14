@@ -1,11 +1,9 @@
 ## 스크립트 공통추가부분
-* `script.add.css / vender.js / common.ui.js / ui.js` 를 html상단에 외부로드 해주세요
+* `vender.js / common.ui.js` 를 html상단에 외부로드 해주세요
 
  ``````
- <link rel="stylesheet" href="../../common/css/script.add.css"/>
  <script src="../../common/js/vender.js"></script>
  <script src="../../common/js/common.ui.js"></script>
- <script src="../../common/js/ui.js"></script> <!--추후에 삭제될 스크립트-->
  ``````
 
 ## Category
@@ -57,6 +55,7 @@ $('#lay07 .cla-close').trigger('click');
 ``````
 > 선택자를 해당버튼 영역에 넣어 click 혹은 custom_open_layer로 실행한다.
 
+> 실 사용사례 : 달력보기 [http://paxnet.moneta.co.kr/pro/freeLive](http://paxnet.moneta.co.kr/pro/freeLive)
 ## Window Pop-up
 * html미리보기 : [http://paxnet.devtree.co.kr/rpan/html/guide/guide_script_01.html](http://paxnet.devtree.co.kr/rpan/html/guide/guide_script_01.html)
 * 새창으로 열리는 윈도우팝업을 실행할수 있습니다.
@@ -251,7 +250,7 @@ $('#lay07 .cla-close').trigger('click');
 
 
 
-*  Double Calendar : 예제 사이트 [http://paxnet.devtree.co.kr/rpan/html/pne/pnenew101.html](http://paxnet.devtree.co.kr/rpan/html/pne/pnenew101.html)
+*  Double Calendar : 예제 사이트 상세검색 [http://paxnet.moneta.co.kr/search/news](http://paxnet.moneta.co.kr/search/news)
 
     >  퍼블리싱 클라스 추가부분
 
